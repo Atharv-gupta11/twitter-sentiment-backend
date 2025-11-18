@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# Logs
+*.log
+!/logs/
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating System files
+.DS_Store
