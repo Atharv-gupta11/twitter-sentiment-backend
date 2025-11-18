@@ -11,3 +11,9 @@ target/
 
 # Operating System files
 .DS_Store
+target/
+*.class
+*.jar
+temp/
+.idea/
+*.iml
